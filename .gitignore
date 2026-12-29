@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vite/
+.vercel/
+.env*
+*.local
+*.log
+.DS_Store
+Thumbs.db
